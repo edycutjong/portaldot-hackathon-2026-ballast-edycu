@@ -10,7 +10,7 @@ readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.11"
 dependencies = [
-    "substrate-interface==1.8.1",
+    "substrate-interface==1.9.0",
     "scalecodec==1.2.12",
     "xxhash>=3",
     "web3>=7,<8",
